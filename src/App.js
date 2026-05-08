@@ -5,6 +5,7 @@ function App() {
     <div className="App">
       <header className="App-header">
         <h1> Lucia M Gil</h1>
+        <h3> Hi. My name is Lucia Gil, I'm a software developer. </h3>
       </header>
     </div>
   );
